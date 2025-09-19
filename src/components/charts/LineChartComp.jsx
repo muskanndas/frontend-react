@@ -1,7 +1,7 @@
 import React from 'react';
 import { ResponsiveContainer, LineChart, Line, XAxis, YAxis, Tooltip, CartesianGrid } from 'recharts';
 
-export function LineChartComp({ data = [], xKey = 'date', yKey = 'cases' }){
+export default function LineChartComp({ data = [], xKey = 'date', yKey = 'cases' }){
   return (
     <div style={{ width: '100%', height: 300 }}>
       <ResponsiveContainer>

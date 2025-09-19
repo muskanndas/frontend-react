@@ -3,7 +3,7 @@ import React, { useEffect, useState } from "react";
 import { fetchAllData } from "../services/api";
 import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip } from "recharts";
 
-export default function CountryWise() {
+ function CountryWise() {
   const [data, setData] = useState([]);
   const [filtered, setFiltered] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -113,12 +113,12 @@ export default function CountryWise() {
                   <td className="px-4 py-2">{row.newCases}</td>
                   <td className="px-4 py-2">{row.newDeaths}</td>
                   <td className="px-4 py-2">{row.newRecovered}</td>
-                  <td className="px-4 py-2">{row.deathsPer100Cases}</td>
-                  <td className="px-4 py-2">{row.recoveredPer100Cases}</td>
-                  <td className="px-4 py-2">{row.deathsPer100Recovered}</td>
+                  <td className="px-4 py-2">{row.deaths100Cases}</td>
+                  <td className="px-4 py-2">{row.recovered100Cases}</td>
+                  <td className="px-4 py-2">{row.deaths100Recovered}</td>
                   <td className="px-4 py-2">{row.confirmedLastWeek}</td>
                   <td className="px-4 py-2">{row.oneWeekChange}</td>
-                  <td className="px-4 py-2">{row.oneWeekPercentIncrease}</td>
+                  <td className="px-4 py-2">{row.oneWeekIncrease}</td>
                   <td className="px-4 py-2">{row.whoRegion}</td>
                 </tr>
               ))}
@@ -147,4 +147,4 @@ export default function CountryWise() {
       </div>
     </div>
   );
-}
+} export default CountryWise;

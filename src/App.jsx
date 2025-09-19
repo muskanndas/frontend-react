@@ -11,10 +11,18 @@ import FullGrouped from './pages/FullGrouped';
 import UsaCountyWise from './pages/UsaCountyWise';
 import Worldometer from './pages/Worldometer';
 
+// import TestApi from "./pages/TestApi";
+
+// function App() {
+//   return <TestApi />;
+// }
+
+// export default App;
+
+
 export default function App(){
   return (
     <div className="min-h-screen flex flex-col">
-      <h1 className="text-4xl font-bold text-red-500">Hello Tailwind</h1>
       <Navbar />
       <main className="flex-1 container mx-auto px-4 py-6">
         <Routes>
@@ -26,8 +34,10 @@ export default function App(){
           <Route path="/usa-county" element={<UsaCountyWise />} />
           <Route path="/worldometer" element={<Worldometer />} />
         </Routes>
-      </main>
+      </main> 
       <Footer />
     </div>
  );
 }
+
+// HOME KA CODE
